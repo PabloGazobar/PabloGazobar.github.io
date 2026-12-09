@@ -1,0 +1,283 @@
+﻿<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio Pawła Przesdzinka. Strony internetowe, grafika i przykładowe projekty.">
+  <title>Paweł Przesdzink | Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: #181329;
+      color: #fbf8ff;
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+
+    nav, main, footer {
+      width: 92%;
+      max-width: 1050px;
+      margin: auto;
+    }
+
+    nav, footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem 1rem;
+      padding: 1rem 0;
+    }
+
+    nav a:first-child, footer strong { margin-right: auto; }
+    a, h1 span { color: #77dcf5; }
+    :focus-visible { outline: 2px solid #77dcf5; outline-offset: 3px; }
+
+    section { margin-bottom: 3rem; }
+    h1, h2, h3 { line-height: 1.15; }
+    h2 { font-size: 1.9rem; }
+    h3 { margin: 0 0 .45rem; }
+    p { color: #d3c9e2; }
+
+    .hero, #kontakt {
+      padding: 1.5rem;
+      border: 1px solid #514367;
+      border-radius: 1rem;
+      background: #241d39;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 1.5rem;
+      background: linear-gradient(120deg, #281e3f, #393663);
+    }
+
+    h1 {
+      margin: .4rem 0;
+      font-size: clamp(2.4rem, 7vw, 5rem);
+      overflow-wrap: anywhere;
+    }
+
+    .portrait {
+      width: clamp(9rem, 26vw, 17rem);
+      aspect-ratio: 1;
+      object-fit: cover;
+      border: 4px solid #77dcf5;
+      border-radius: 50%;
+    }
+
+    #o-mnie { max-width: 67ch; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 1rem;
+    }
+
+    article, figure {
+      margin: 0;
+      border: 1px solid #514367;
+      border-radius: .75rem;
+      background: #241d39;
+    }
+
+    article, figcaption { padding: 1rem; }
+    article p, figcaption p, li p { margin: 0; }
+
+    figure { overflow: hidden; }
+    figure img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    li { margin-bottom: .65rem; }
+    form { max-width: 36rem; }
+    label { display: block; margin-top: .75rem; }
+    input, textarea {
+      display: block;
+      width: 100%;
+      padding: .55rem;
+      border: 1px solid #514367;
+      border-radius: .35rem;
+      background: #181329;
+      color: inherit;
+      font: inherit;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: .5rem;
+      padding: .55rem .85rem;
+      border: 0;
+      border-radius: .4rem;
+      background: #77dcf5;
+      color: #14112d;
+      font: inherit;
+      font-weight: bold;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .button + a { margin-left: .5rem; }
+    .button:hover { background: #afeaff; }
+    #draft-status:empty { display: none; }
+
+    @media (max-width: 560px) {
+      .hero { grid-template-columns: 1fr; }
+      #projekty .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+  </style>
+</head>
+<body id="start">
+  <header>
+    <nav aria-label="Menu główne">
+      <a href="#start"><strong>Paweł Przesdzink</strong></a>
+      <a href="#o-mnie">O mnie</a>
+      <a href="#oferta">Oferta</a>
+      <a href="#projekty">Projekty</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="name">
+      <div>
+        <p>Strony internetowe i grafika</p>
+        <h1 id="name">Paweł<br><span>Przesdzink</span></h1>
+        <p>Projektuję czytelne strony i grafiki dopasowane do tego, co chcesz pokazać.</p>
+        <a class="button" href="#projekty">Zobacz projekty</a>
+        <a href="#kontakt">Napisz do mnie</a>
+      </div>
+      <img class="portrait" src="portret.jpg" alt="Mężczyzna w okularach">
+    </section>
+
+    <section id="o-mnie">
+      <h2>O mnie</h2>
+      <p>Projektuję proste strony internetowe i tworzę grafiki. Lubię czytelne układy, wyraziste kolory i zdjęcia, które pomagają opowiedzieć o projekcie.</p>
+      <p>Zaczynam od ustalenia, co odwiedzający ma znaleźć na stronie. Potem układam treść, dobieram typografię i sprawdzam, czy całość wygodnie czyta się na telefonie.</p>
+    </section>
+
+    <section id="oferta">
+      <h2>W czym mogę pomóc</h2>
+      <div class="grid">
+        <article>
+          <h3>Strony wizytówkowe</h3>
+          <p>Jednostronicowe portfolio lub strona dla małej firmy z opisem oferty, zdjęciami i kontaktem.</p>
+        </article>
+        <article>
+          <h3>Grafika do internetu</h3>
+          <p>Banery, grafiki do postów i proste ilustracje przygotowane w rozmiarach pasujących do miejsca publikacji.</p>
+        </article>
+        <article>
+          <h3>Odświeżenie strony</h3>
+          <p>Uporządkowanie menu i treści, dobór kolorów oraz poprawki w układzie na małych ekranach.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projekty">
+      <h2>Przykładowe projekty</h2>
+      <div class="grid">
+        <figure>
+          <img src="rozmowa.jpg" alt="Kolorowe dymki rozmowy" loading="lazy">
+          <figcaption>
+            <h3>Rozmowa</h3>
+            <p>Prosty motyw graficzny do sekcji kontaktowej.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="sluchawki.jpg" alt="Różowa postać w słuchawkach" loading="lazy">
+          <figcaption>
+            <h3>Słuchawki</h3>
+            <p>Pomysł na grafikę do okładki playlisty.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="pomysl.jpg" alt="Żółta żarówka na błękitnym tle" loading="lazy">
+          <figcaption>
+            <h3>Pomysł</h3>
+            <p>Ilustracja na baner z mocnym kontrastem kolorów.</p>
+          </figcaption>
+        </figure>
+        <figure>
+          <img src="rzezba.jpg" alt="Popiersie na turkusowym tle" loading="lazy">
+          <figcaption>
+            <h3>Rzeźba</h3>
+            <p>Motyw do cyfrowego plakatu wystawy.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="wspolpraca">
+      <h2>Jak wygląda współpraca</h2>
+      <ol>
+        <li>
+          <strong>Ustalamy cel</strong>
+          <p>Co ma powstać, dla kogo i jakie materiały są już gotowe.</p>
+        </li>
+        <li>
+          <strong>Oglądasz szkic</strong>
+          <p>Na pierwszym układzie sprawdzamy kolejność treści, kolory i styl.</p>
+        </li>
+        <li>
+          <strong>Dopracowujemy szczegóły</strong>
+          <p>Wprowadzam poprawki i sprawdzam gotowy projekt na telefonie i komputerze.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="kontakt">
+      <h2>Chcę Cię usłyszeć</h2>
+      <p>Masz pomysł na stronę lub grafikę? Napisz, czego potrzebujesz i kiedy projekt ma być gotowy. Jeśli masz inspiracje, możesz wkleić do nich linki.</p>
+      <p>Formularz pozwala pobrać wiadomość jako plik tekstowy.</p>
+
+      <form id="contact-form">
+        <label for="contact-name">Imię</label>
+        <input id="contact-name" name="name" autocomplete="given-name" required>
+
+        <label for="contact-email">E-mail</label>
+        <input id="contact-email" name="email" type="email" autocomplete="email" required>
+
+        <label for="contact-message">Wiadomość</label>
+        <textarea id="contact-message" name="message" rows="4" required></textarea>
+
+        <button class="button" type="submit">Pobierz wiadomość (.txt)</button>
+        <p id="draft-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <strong>Paweł Przesdzink</strong>
+    <a href="#start">Wróć na górę</a>
+  </footer>
+  <script>
+    const form = document.getElementById('contact-form');
+
+    // Zapisz dane z formularza jako plik tekstowy.
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+
+      const name = form.elements.name.value;
+      const email = form.elements.email.value;
+      const message = form.elements.message.value;
+      const text = 'Imię: ' + name + '\nE-mail: ' + email + '\n\n' + message;
+
+      const file = new Blob([text], { type: 'text/plain;charset=utf-8' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(file);
+      link.download = 'wiadomosc.txt';
+      link.click();
+
+      setTimeout(function () {
+        URL.revokeObjectURL(link.href);
+      }, 1000);
+
+      document.getElementById('draft-status').textContent =
+        'Wiadomość została przygotowana do pobrania.';
+    });
+  </script>
+</body>
+</html>
